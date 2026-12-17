@@ -58,7 +58,7 @@ import kotlin.math.sqrt
 
 val GSON: Gson = Gson()
 
-const val PLACEHOLDERS = "exteraGramPlaceholders"
+const val PLACEHOLDERS = "KeepGramPlaceholders"
 
 private const val DEFAULT_BOT_ID = 8083294286L
 private const val DEFAULT_BOT_NAME = "exteraAuthBot"
@@ -230,7 +230,7 @@ fun setProxyDisabledOn(condition: ProxyDisableCondition, disable: Boolean) {
     doNotUseProxy = if (disable) doNotUseProxy or condition.flag else doNotUseProxy and condition.flag.inv()
 }
 
-var customSavePath by StringPref("exteraGram")
+var customSavePath by StringPref("KeepGram")
 
 var doNotMarkAsNew = ArrayList<String>()
 var newFeaturesShowedAt = HashMap<String, Long>()

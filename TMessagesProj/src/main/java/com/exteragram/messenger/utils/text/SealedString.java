@@ -21,7 +21,7 @@ import java.security.MessageDigest;
 
 public final class SealedString {
     private static final int SALT_LENGTH = 8;
-    private static final byte[] KEY = "exteraGram/SealedString/v1".getBytes(StandardCharsets.UTF_8);
+    private static final byte[] KEY = "KeepGram/SealedString/v1".getBytes(StandardCharsets.UTF_8);
 
     private SealedString() {
     }
