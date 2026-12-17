@@ -31,7 +31,7 @@ class WalletTransactionAmountView extends FrameLayout {
         amount.setIncludeFontPadding(false);
         amount.setGravity(Gravity.RIGHT | Gravity.CENTER_VERTICAL);
         amount.setTextSize(TypedValue.COMPLEX_UNIT_DIP, 14);
-        amount.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+        amount.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
         addView(amount);
         flatDiamond = new ImageView(context);
         flatDiamond.setScaleType(ImageView.ScaleType.FIT_CENTER);

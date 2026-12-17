@@ -2072,7 +2072,7 @@ public class WalletActivity extends UniversalFragment implements NotificationCen
         title.setText(LocaleController.getString(R.string.WalletHowItWorks));
         ThemeBind.textColor(title, Theme.key_dialogTextBlack, resourceProvider);
         title.setTextSize(TypedValue.COMPLEX_UNIT_DIP, 17);
-        title.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+        title.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
         title.setGravity(Gravity.CENTER);
         layout.addView(title, LayoutHelper.createLinear(
                 LayoutHelper.MATCH_PARENT,
@@ -2185,7 +2185,7 @@ public class WalletActivity extends UniversalFragment implements NotificationCen
         title.setText(LocaleController.getString(R.string.WalletFirstGrams));
         ThemeBind.textColor(title, Theme.key_dialogTextBlack, resourceProvider);
         title.setTextSize(TypedValue.COMPLEX_UNIT_DIP, 17);
-        title.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+        title.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
         title.setGravity(Gravity.CENTER);
         layout.addView(title, LayoutHelper.createLinear(
                 LayoutHelper.MATCH_PARENT,
@@ -4034,7 +4034,7 @@ public class WalletActivity extends UniversalFragment implements NotificationCen
             copyButton.setTextSize(TypedValue.COMPLEX_UNIT_DIP, 14);
             copyButton.setGravity(Gravity.CENTER);
             copyButton.setCompoundDrawablePadding(dp(4));
-            copyButton.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+            copyButton.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
             copyButton.setPadding(dp(10), 0, dp(12), 0);
             copyButton.setBackground(Theme.createSimpleSelectorRoundRectDrawable(
                     dp(18),
@@ -4081,7 +4081,7 @@ public class WalletActivity extends UniversalFragment implements NotificationCen
             copiedView.setText(LocaleController.getString(R.string.WalletAddressCopiedShort));
             copiedView.setTextColor(WALLET_BLUE);
             copiedView.setTextSize(TypedValue.COMPLEX_UNIT_DIP, 14);
-            copiedView.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+            copiedView.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
             copiedView.setGravity(Gravity.CENTER);
             copiedView.setCompoundDrawablePadding(dp(3));
             final Drawable checkIcon = context.getResources()
@@ -4101,7 +4101,7 @@ public class WalletActivity extends UniversalFragment implements NotificationCen
             showQrButton.setText(LocaleController.getString(R.string.WalletShowMyQR));
             showQrButton.setTextColor(WALLET_BLUE);
             showQrButton.setTextSize(TypedValue.COMPLEX_UNIT_DIP, 14);
-            showQrButton.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+            showQrButton.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
             showQrButton.setGravity(Gravity.CENTER);
             showQrButton.setPadding(dp(12), 0, dp(12), 0);
             showQrButton.setBackground(Theme.createSimpleSelectorRoundRectDrawable(

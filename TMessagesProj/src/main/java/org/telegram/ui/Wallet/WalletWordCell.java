@@ -363,7 +363,7 @@ public class WalletWordCell extends FrameLayout {
             for (int i = 0; i < 3; i++) {
                 TextView item = new TextView(ctx);
                 item.setTextSize(14);
-                item.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+                item.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
                 item.setGravity(Gravity.CENTER);
                 item.setIncludeFontPadding(false);
                 item.setSingleLine(true);

@@ -259,12 +259,14 @@ public class AndroidUtilities {
     public final static int REPLACING_TAG_TYPE_LINK_NBSP = 3;
     public final static int REPLACING_TAG_TYPE_UNDERLINE = 4;
 
+    // KeepGram default typeface is Inter (SIL OFL 1.1, see assets/fonts/LICENSE-Inter-OFL.txt);
+    // the ROBOTO_* names are kept for compatibility with existing call sites (spec D3).
     public final static String TYPEFACE_ROBOTO_CONDENSED_BOLD = "fonts/rcondensedbold.ttf";
-    public final static String TYPEFACE_ROBOTO_REGULAR = "fonts/rregular.ttf";
-    public final static String TYPEFACE_ROBOTO_ITALIC = "fonts/ritalic.ttf";
-    public final static String TYPEFACE_ROBOTO_MEDIUM = "fonts/rmedium.ttf";
+    public final static String TYPEFACE_ROBOTO_REGULAR = "fonts/Inter-Regular.ttf";
+    public final static String TYPEFACE_ROBOTO_ITALIC = "fonts/Inter-Italic.ttf";
+    public final static String TYPEFACE_ROBOTO_MEDIUM = "fonts/Inter-SemiBold.ttf";
     public final static String TYPEFACE_ROBOTO_EXTRA_BOLD = "fonts/rextrabold.ttf";
-    public final static String TYPEFACE_ROBOTO_MEDIUM_ITALIC = "fonts/rmediumitalic.ttf";
+    public final static String TYPEFACE_ROBOTO_MEDIUM_ITALIC = "fonts/Inter-MediumItalic.ttf";
     public final static String TYPEFACE_ROBOTO_MONO = "fonts/rmono.ttf";
     public final static String TYPEFACE_MERRIWEATHER_BOLD = "fonts/mw_bold.ttf";
     public final static String TYPEFACE_NUNITO_EXTRABOLD = "fonts/nunito_extrabold.ttf";

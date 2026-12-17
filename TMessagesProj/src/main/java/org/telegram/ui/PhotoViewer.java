@@ -473,7 +473,7 @@ public class PhotoViewer implements NotificationCenter.NotificationCenterDelegat
 //                titleTextView[i].setGravity(Gravity.LEFT | Gravity.CENTER_VERTICAL);
 //                titleTextView[i].setTextColor(0xffffffff);
 //                titleTextView[i].setTextSize(20);
-//                titleTextView[i].setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+//                titleTextView[i].setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
 //                titleTextView[i].setDrawablePadding(AndroidUtilities.dp(4));
 //                titleTextView[i].setScrollNonFitText(true);
 //                titleLayout.addView(titleTextView[i], LayoutHelper.createFrame(LayoutHelper.MATCH_PARENT, LayoutHelper.WRAP_CONTENT, Gravity.LEFT | Gravity.CENTER_VERTICAL));

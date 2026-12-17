@@ -78,7 +78,7 @@ public class CollectibleCell extends FrameLayout implements Theme.Colorable {
         titleView.setIncludeFontPadding(false);
         titleView.setGravity(Gravity.CENTER_VERTICAL);
         titleView.setTextSize(TypedValue.COMPLEX_UNIT_DIP, 16);
-        titleView.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+        titleView.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
         textLayout.addView(titleView, LayoutHelper.createLinear(LayoutHelper.MATCH_PARENT, 20));
 
         subtitleView = new TextView(context);
