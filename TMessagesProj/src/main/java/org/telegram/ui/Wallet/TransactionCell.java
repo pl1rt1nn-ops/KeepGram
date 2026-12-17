@@ -156,7 +156,7 @@ public class TransactionCell extends FrameLayout implements Theme.Colorable {
         titleView.setIncludeFontPadding(false);
         titleView.setGravity(Gravity.CENTER_VERTICAL);
         titleView.setTextSize(TypedValue.COMPLEX_UNIT_DIP, 15);
-        titleView.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+        titleView.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
         titleView.setMaxWidth(dp(120));
         textLayout.addView(titleView, LayoutHelper.createLinear(LayoutHelper.MATCH_PARENT, 18, 0, 9, 0, 0));
 

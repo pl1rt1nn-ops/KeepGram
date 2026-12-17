@@ -58,7 +58,7 @@ import kotlin.math.sqrt
 
 val GSON: Gson = Gson()
 
-const val PLACEHOLDERS = "exteraGramPlaceholders"
+const val PLACEHOLDERS = "KeepGramPlaceholders"
 
 private const val DEFAULT_BOT_ID = 8083294286L
 private const val DEFAULT_BOT_NAME = "exteraAuthBot"
@@ -230,7 +230,7 @@ fun setProxyDisabledOn(condition: ProxyDisableCondition, disable: Boolean) {
     doNotUseProxy = if (disable) doNotUseProxy or condition.flag else doNotUseProxy and condition.flag.inv()
 }
 
-var customSavePath by StringPref("exteraGram")
+var customSavePath by StringPref("KeepGram")
 
 var doNotMarkAsNew = ArrayList<String>()
 var newFeaturesShowedAt = HashMap<String, Long>()
@@ -242,7 +242,9 @@ var editingIconPackId by NullableStringPref(null)
 // Appearance
 var avatarCorners by FloatPref(28.0f)
 var singleCornerRadius by BooleanPref(false)
-var dividerStyle by EnumPref(DividerStyle.LINE)
+// iOS look: chat list and section cards read as one continuous rounded surface,
+// so separators are hidden and headers sit inside the sections (spec D3, art_4jJ4FJFX).
+var dividerStyle by EnumPref(DividerStyle.HIDDEN)
 var forceSnow by BooleanPref(false)
 var hideActionBarStatus by BooleanPref(false)
 var centerTitle by BooleanPref(false)
@@ -256,7 +258,8 @@ var tabCounterMode by EnumPref(TabCounterMode.ALL)
 var hideAllChats by BooleanPref(false)
 
 var squareFab by BooleanPref(true)
-var sectionRadius by FloatPref(DEFAULT_SECTION_RADIUS_DP.toFloat())
+// iOS look defaults: larger unified section cards (spec D3, art_4jJ4FJFX).
+var sectionRadius by FloatPref(28.0f)
 private var sectionsSeparatedHeadersPreference by BooleanPref(true, "sectionsSeparatedHeaders")
 var sectionsSeparatedHeaders: Boolean
     get() = dividerStyle == DividerStyle.SEGMENTS || sectionsSeparatedHeadersPreference

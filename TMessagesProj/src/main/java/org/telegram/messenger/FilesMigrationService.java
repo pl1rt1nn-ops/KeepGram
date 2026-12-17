@@ -104,7 +104,7 @@ public class FilesMigrationService extends Service {
         }
 
         File newPath = ApplicationLoader.applicationContext.getExternalFilesDir(null);
-        File telegramPath = new File(newPath, "exteraGram");
+        File telegramPath = new File(newPath, "KeepGram");
         File oldPath = new File(path, "exteraGram");
 
         totalFilesCount = getFilesCount(oldPath);

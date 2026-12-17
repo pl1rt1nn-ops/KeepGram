@@ -73,7 +73,7 @@ public class BackupBottomSheet extends BottomSheet {
         title.setGravity(Gravity.CENTER_HORIZONTAL);
         title.setTextColor(getThemedColor(Theme.key_windowBackgroundWhiteBlackText));
         title.setTextSize(TypedValue.COMPLEX_UNIT_DIP, 20);
-        title.setTypeface(AndroidUtilities.getTypeface("fonts/rmedium.ttf"));
+        title.setTypeface(AndroidUtilities.getTypeface("fonts/Inter-Medium.ttf"));
         title.setText(LocaleController.getString(R.string.ImportTitle));
         linearLayout.addView(title, LayoutHelper.createFrame(LayoutHelper.MATCH_PARENT, LayoutHelper.WRAP_CONTENT, 0, 40, 20, 40, 0));
 
