@@ -110,3 +110,13 @@ chat_inReplyLine=-16745729
 chat_outReplyLine=-1
 listSelector=781094547
 divider=-1842200
+// Liquid Glass tint roles (iOS 26 palette; see BlurredBackgroundProviderImpl)
+glass_defaultIcon=-14935010
+glass_defaultText=-14935010
+glass_targetMainTabs=-855305
+glass_targetMainTopPanel=-855305
+glass_tabSelected=-16745729
+glass_tabSelectedText=-16087809
+glass_tabUnselected=-7434605
+// Semi-transparent glass panel tints (see BlurredBackgroundProviderImpl)
+chat_topPanelBackground=-1930235145
