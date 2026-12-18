@@ -22,6 +22,7 @@ import java.util.ArrayList;
 import java.util.HashSet;
 import java.util.Iterator;
 
+import com.exteragram.messenger.ExteraConfig;
 import me.vkryl.core.BitwiseUtils;
 
 public class LiteMode {
@@ -220,6 +221,10 @@ public class LiteMode {
             // always enabled for tablets
             return true;
         }
+        if (flag == FLAG_LIQUID_GLASS && !ExteraConfig.isLiquidGlassEffective()) {
+            // KeepGram glass profile: the owner-level switch gates the effective flag
+            return false;
+        }
         return (getValue() & preprocessFlag(flag)) > 0;
     }
 
@@ -343,6 +348,12 @@ public class LiteMode {
                     }
                 }
             }
+        }
+
+        // KeepGram: Liquid Glass is on by default for devices passing the upstream gate (spec art_bflyMca3, D1).
+        // Applied after the migration chain, so migrating users get it too — the opposite of upstream's &=~ strip.
+        if (Build.VERSION.SDK_INT >= 33 && (SharedConfig.getDevicePerformanceClass() >= SharedConfig.PERFORMANCE_CLASS_AVERAGE || BuildVars.DEBUG_PRIVATE_VERSION)) {
+            defaultValue |= FLAG_LIQUID_GLASS;
         }
 
         int prevValue = value;
