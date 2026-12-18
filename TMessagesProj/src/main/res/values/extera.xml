@@ -436,6 +436,8 @@
     <!-- Blur & Effects -->
     <string name="BlurOptions">Blur Options</string>
     <string name="GlassOutlineStyle">Glass Outline</string>
+    <string name="LiquidGlass">Liquid Glass</string>
+    <string name="LiquidGlassInfo">iOS-style liquid glass effect on panels. Needs blur enabled and a supported device.</string>
     <string name="GlassOutlineGlare">Glare</string>
     <string name="GlassOutlineSolid">Solid</string>
     <string name="GlassOutlineHidden">Hidden</string>

@@ -18,6 +18,7 @@ package com.exteragram.messenger
 
 import android.app.Activity
 import android.content.SharedPreferences
+import android.os.Build
 import android.util.Pair
 import androidx.core.content.edit
 import com.exteragram.messenger.backup.PreferencesUtils
@@ -300,9 +301,17 @@ val aospTransitions get() = transitionAnimation == TransitionAnimation.AOSP
 val springSwipeback get() = transitionAnimation != TransitionAnimation.DEFAULT
 
 // Blur Preferences
+var liquidGlassEnabled by BooleanPref(true)
 var glassOutlineStyle by EnumPref(GlassOutlineStyle.GLARE)
 var glassMessageMenu by BooleanPref(true)
 var headerBlurStyle by EnumPref(HeaderBlurStyle.PROGRESSIVE)
+
+/** Mirrors the upstream gate (LiteModeSettingsActivity:690): API 33+ and performance class AVERAGE+. Never widened. */
+val liquidGlassSupported: Boolean
+    get() = Build.VERSION.SDK_INT >= 33
+        && (SharedConfig.getDevicePerformanceClass() >= SharedConfig.PERFORMANCE_CLASS_AVERAGE || BuildVars.DEBUG_PRIVATE_VERSION)
+
+fun isLiquidGlassEffective(): Boolean = liquidGlassEnabled && liquidGlassSupported
 
 // Event icon style
 var eventType by IntegerPref(0)

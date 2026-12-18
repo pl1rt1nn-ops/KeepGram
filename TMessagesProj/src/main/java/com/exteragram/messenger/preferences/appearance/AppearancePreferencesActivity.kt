@@ -47,6 +47,7 @@ import org.telegram.ui.Cells.TextCell
 import org.telegram.ui.Components.BulletinFactory
 import org.telegram.ui.Components.UItem
 import org.telegram.ui.Components.UniversalAdapter
+import org.telegram.utils.glass.GlassEngine
 import java.util.ArrayList
 
 class AppearancePreferencesActivity : BasePreferencesActivity() {
@@ -90,6 +91,7 @@ class AppearancePreferencesActivity : BasePreferencesActivity() {
         GLASS_OUTLINE_STYLE,
         HEADER_BLUR_STYLE,
         GLASS_MESSAGE_MENU,
+        LIQUID_GLASS,
         NEW_CHAT_HEADER_STYLE,
         NEW_NAVIGATION_BAR_STYLE,
         NEW_FAB_STYLE,
@@ -232,6 +234,7 @@ class AppearancePreferencesActivity : BasePreferencesActivity() {
         items.add(UItem.asShadow())
 
         items.add(UItem.asHeader(getString(R.string.BlurOptions)))
+        items.addIf(liquidGlassSupported, uCheck(AppearanceItem.LIQUID_GLASS, getString(R.string.LiquidGlass), liquidGlassEnabled, getString(R.string.LiquidGlassInfo), linkAlias = "liquidGlassEnabled"))
         items.add(uButton(AppearanceItem.GLASS_OUTLINE_STYLE, getString(R.string.GlassOutlineStyle), value = glassOutlineStyles[glassOutlineStyle.ordinal], linkAlias = "glassOutlineStyle"))
         items.add(uCheck(AppearanceItem.GLASS_MESSAGE_MENU, getString(R.string.GlassMessageMenu), glassMessageMenu, getString(R.string.GlassMessageMenuInfo), linkAlias = "glassMessageMenu"))
         items.addIf(Build.VERSION.SDK_INT >= Build.VERSION_CODES.S, uButton(AppearanceItem.HEADER_BLUR_STYLE, getString(R.string.HeaderBlurStyle), value = getHeaderBlurStyleName(currentHeaderBlurStyle()), linkAlias = "headerBlurStyle"))
@@ -333,6 +336,11 @@ class AppearancePreferencesActivity : BasePreferencesActivity() {
             AppearanceItem.GLASS_MESSAGE_MENU -> {
                 toggleBooleanSettingAndRefresh(item) { glassMessageMenu = it }
                 handleGlassMessageMenuChange()
+            }
+            AppearanceItem.LIQUID_GLASS -> {
+                toggleBooleanSettingAndRefresh(item) { liquidGlassEnabled = it }
+                GlassEngine.getCurrentGlassSettings()
+                parentLayout.rebuildFragments(0)
             }
             else -> {}
         }
