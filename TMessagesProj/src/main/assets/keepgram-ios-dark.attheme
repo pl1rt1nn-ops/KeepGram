@@ -42,7 +42,7 @@ actionBarDefaultArchived=-16777216
 actionBarDefaultArchivedTitle=-1
 actionBarDefaultArchivedIcon=-16087809
 actionBarDefaultArchivedSearch=-7434605
-actionBarDefaultArchivedSearchPlaceholder=-12040118
+actionBarDefaultSearchArchivedPlaceholder=-12040118
 actionBarActionModeDefault=-14935010
 actionBarActionModeDefaultTop=-13882322
 actionBarActionModeDefaultIcon=-16087809
@@ -108,5 +108,16 @@ chat_outTimeText=-1275068417
 chat_outSentCheck=-1275068417
 chat_inReplyLine=-16087809
 chat_outReplyLine=-1
-listSelector=777673310
+listSelectorSDK21=777673310
 divider=-13092806
+// Liquid Glass tint roles (iOS 26 palette; see BlurredBackgroundProviderImpl)
+glass_defaultIcon=-1
+glass_defaultText=-1
+glass_targetMainTabs=-14935010
+glass_targetMainTopPanel=-14935010
+glass_tabSelected=-16087809
+glass_tabSelectedText=-1
+glass_tabUnselected=-7434605
+// Semi-transparent glass panel tints (see BlurredBackgroundProviderImpl)
+chat_topPanelBackground=-870573026
+chat_messagePanelBackground=-434365410
